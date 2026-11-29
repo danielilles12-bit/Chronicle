@@ -794,7 +794,8 @@
   "mcq": [
    "Joe Frazier",
    "Sonny Liston"
-  ]
+  ],
+  "start": 1
  },
  {
   "id": "napoleon",
@@ -4691,7 +4692,8 @@
   "mcq": [
    "Mahatma Gandhi",
    "Swami Vivekananda"
-  ]
+  ],
+  "start": 8
  },
  {
   "id": "ramesses-ii",
@@ -8500,7 +8502,8 @@
   "mcq": [
    "Gerald Ford",
    "Walter Mondale"
-  ]
+  ],
+  "start": 7
  },
  {
   "id": "nixon",
@@ -11700,7 +11703,8 @@
   "mcq": [
    "Fidel Castro",
    "Francisco Franco"
-  ]
+  ],
+  "start": 7
  },
  {
   "id": "ayn-rand",

@@ -607,8 +607,9 @@
    "why": "Other people crowd the frame; grainy"
   },
   "galileo": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Six of nine cells near-black garment; basically a black square on phone."
   },
   "gandhi": {
    "ok": true,
@@ -752,8 +753,9 @@
    "why": "Classic photo; waistcoat, bow tie, then face"
   },
   "hatshepsut": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Broken granite head; unfamiliar likeness, opener is blank wall."
   },
   "helen-keller": {
    "ok": true,
@@ -914,8 +916,9 @@
    "why": "Dark, flat backdrop; likeness unknown"
   },
   "jan-van-eyck": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Mostly dark; obscure likeness; turban opener too revealing."
   },
   "jane-addams": {
    "ok": false,
@@ -951,7 +954,8 @@
   },
   "jimmy-carter": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 7
   },
   "jinnah": {
    "ok": false,
@@ -970,8 +974,9 @@
    "by": "owner-approved"
   },
   "john-adams": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Very dark garment and backdrop; two-state round."
   },
   "john-f-kennedy": {
    "ok": true,
@@ -1313,7 +1318,8 @@
   },
   "muhammad-ali": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 1
   },
   "mussolini": {
    "ok": true,
@@ -1419,7 +1425,7 @@
   },
   "pinochet": {
    "ok": true,
-   "start": 6,
+   "start": 7,
    "by": "opus",
    "why": "Uniform, aiguillette, sash give a George V style path"
   },
@@ -1483,7 +1489,8 @@
   },
   "rabindranath-tagore": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 8
   },
   "rachel-carson": {
    "ok": false,
@@ -1522,8 +1529,9 @@
    "by": "owner-struck"
   },
   "rene-descartes": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Black garment and dark backdrop; opener flat dark."
   },
   "rfk": {
    "ok": true,
@@ -1655,8 +1663,9 @@
    "why": "Full-length painting; sabre hand opener, sash then face"
   },
   "simone-de-beauvoir": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Grainy face-only crop; opener is the money cell."
   },
   "sitting-bull": {
    "ok": true,
@@ -1975,8 +1984,9 @@
    "why": "Generic fort; unknown to audience."
   },
   "amber-room": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Uniform amber panels; playbook struck unsatisfying tear."
   },
   "american-gothic": {
    "ok": true,
@@ -2023,8 +2033,9 @@
    "why": "Museum building; banners dominate facade"
   },
   "axum-obelisk": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Unknown; six of nine cells flat sky."
   },
   "aztec-sun-stone": {
    "ok": true,
@@ -2114,7 +2125,7 @@
   },
   "boudhanath": {
    "ok": true,
-   "start": 6,
+   "start": 7,
    "by": "opus",
    "why": "Dome edge, then prayer flags, then the eyes"
   },
@@ -2183,8 +2194,9 @@
    "why": "Distinct blue-white facade; good graded path"
   },
   "chambord": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Third sky, third lawn; castle jumps straight to answer."
   },
   "chan-chan": {
    "ok": false,
@@ -2291,8 +2303,9 @@
    "why": "Generic columns in ruins, unknown site"
   },
   "cyrus-cylinder": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Bottom third empty glass plinth; weak image."
   },
   "daigo-fukuryu-maru": {
    "ok": false,
@@ -2371,8 +2384,9 @@
    "by": "owner-struck"
   },
   "elgin-marbles": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Uniform frieze, museum caption; no graded reveal."
   },
   "ellora-kailasa": {
    "ok": false,
@@ -2445,8 +2459,9 @@
    "by": "owner-approved"
   },
   "gobekli-tepe": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Unknown generic rubble, like Ajanta."
   },
   "golden-gate-bridge": {
    "ok": true,
@@ -2535,10 +2550,10 @@
    "by": "owner-approved"
   },
   "hanging-gardens": {
-   "ok": true,
+   "ok": false,
    "start": 4,
-   "by": "sonnet",
-   "why": "Engraving; terrace top opener, plan-of-city noise minor"
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Speculative engraving, no iconic view; reads as generic terraced building."
   },
   "hattusa": {
    "ok": false,
@@ -2614,8 +2629,9 @@
    "why": "Obscure; tiny bone in glass case"
   },
   "ishtar-gate": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Crowded museum shot, angled; opener was ceiling."
   },
   "itsukushima-shrine": {
    "ok": true,
@@ -2646,10 +2662,10 @@
    "why": "Blurry, generic bodhisattva, not a specific relic"
   },
   "karnak-temple": {
-   "ok": true,
+   "ok": false,
    "start": 3,
-   "by": "sonnet",
-   "why": "Hypostyle hall; opener was sky, use temple masonry"
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Generic columns and sky; reads as ruins."
   },
   "kerma-deffufa": {
    "ok": false,
@@ -2714,8 +2730,9 @@
    "by": "owner-approved"
   },
   "las-meninas": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Too dark for phone; most cells dark."
   },
   "lascaux": {
    "ok": true,
@@ -2852,8 +2869,9 @@
    "why": "Unknown site; sky and road cells"
   },
   "mesa-verde": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Lower row bushes, tourists; weak recognition."
   },
   "met-museum": {
    "ok": false,
@@ -2872,8 +2890,9 @@
    "by": "owner-approved"
   },
   "mikasa": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Obscure Japanese battleship."
   },
   "milan-cathedral": {
    "ok": true,
@@ -2972,8 +2991,9 @@
    "why": "Garden facade; opener was sky, use facade"
   },
   "palace-of-westminster": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Half sky and river, no Big Ben; opener was water."
   },
   "palenque-temple": {
    "ok": false,
@@ -3252,7 +3272,8 @@
   },
   "st-edwards-crown": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 3
   },
   "st-marks-basilica": {
    "ok": false,
@@ -3474,10 +3495,10 @@
    "by": "owner-approved"
   },
   "uffington-white-horse": {
-   "ok": true,
+   "ok": false,
    "start": 2,
-   "by": "opus",
-   "why": "7 is grass; open on chalk lines, Nazca-style reveal"
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Aerial view; horse barely readable, opener is blank grass and shadow."
   },
   "uffizi": {
    "ok": false,
@@ -3508,8 +3529,9 @@
    "by": "owner-approved"
   },
   "uxmal": {
-   "ok": true,
-   "by": "owner-approved"
+   "ok": false,
+   "by": "sonnet-audit-2026-11-29",
+   "why": "Generic pyramid; opener is lawn and wall."
   },
   "valley-of-kings": {
    "ok": false,
@@ -3539,7 +3561,8 @@
   },
   "venus-willendorf": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 3
   },
   "victoria-albert-museum": {
    "ok": false,
@@ -3603,7 +3626,8 @@
   },
   "windsor-castle": {
    "ok": true,
-   "by": "owner-approved"
+   "by": "owner-approved",
+   "start": 2
   },
   "winged-victory": {
    "ok": true,
@@ -6860,6 +6884,50 @@
    "by": "opus-critic"
   },
   "conn-342": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-343": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-344": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-345": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-346": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-347": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-348": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-349": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-350": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-351": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-352": {
+   "ok": true,
+   "by": "opus-critic"
+  },
+  "conn-353": {
    "ok": true,
    "by": "opus-critic"
   }

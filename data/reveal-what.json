@@ -2839,7 +2839,8 @@
   "mcq": [
    "Venus of Laussel",
    "Lion-man of Hohlenstein"
-  ]
+  ],
+  "start": 3
  },
  {
   "id": "vitruvian-man",
@@ -2892,7 +2893,8 @@
   "mcq": [
    "Warwick Castle",
    "Edinburgh Castle"
-  ]
+  ],
+  "start": 2
  },
  {
   "id": "winged-victory",
@@ -3260,7 +3262,8 @@
   "mcq": [
    "Swayambhunath",
    "Sanchi Stupa"
-  ]
+  ],
+  "start": 7
  },
  {
   "id": "buckingham-palace",
@@ -8355,7 +8358,8 @@
    "Holy Crown of St Stephen",
    "Imperial State Crown"
   ],
-  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "start": 3
  },
  {
   "id": "cullinan-diamond",

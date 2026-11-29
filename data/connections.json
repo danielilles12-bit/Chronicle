@@ -16027,5 +16027,522 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conn-343",
+  "title": "Building Character",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Parts of a church building",
+    "items": [
+     "Nave",
+     "Crypt",
+     "Spire",
+     "Font"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Orders of classical columns",
+    "items": [
+     "Doric",
+     "Ionic",
+     "Corinthian",
+     "Tuscan"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Styles of English architecture",
+    "items": [
+     "Norman",
+     "Jacobean",
+     "Baroque",
+     "Regency"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Terms from printed typography",
+    "items": [
+     "Roman",
+     "Italic",
+     "Serif",
+     "Gothic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-344",
+  "title": "Royal Flush",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Kept by an open fireplace",
+    "items": [
+     "Tongs",
+     "Shovel",
+     "Brush",
+     "Bellows"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Worn by a Tudor gentleman",
+    "items": [
+     "Doublet",
+     "Codpiece",
+     "Hose",
+     "Jerkin"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Terms from whist and bridge",
+    "items": [
+     "Ruff",
+     "Trick",
+     "Rubber",
+     "Slam"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Blamed, in history or legend, for killing a king of England",
+    "items": [
+     "Lampreys",
+     "Peaches",
+     "Molehill",
+     "Poker"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-345",
+  "title": "Hind Sight",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Sailed under the Tudors",
+    "items": [
+     "Golden Hind",
+     "Mary Rose",
+     "Revenge",
+     "Ark Royal"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Tasks in the Twelve Labours of Heracles",
+    "items": [
+     "Hydra",
+     "Cerberus",
+     "Stables",
+     "Apples"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Issued or imposed by a medieval pope",
+    "items": [
+     "Bull",
+     "Indulgence",
+     "Interdict",
+     "Excommunication"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Royal badges of Plantagenet, Lancastrian and Yorkist kings",
+    "items": [
+     "Boar",
+     "Hart",
+     "Sun",
+     "Swan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-346",
+  "title": "Peer Review",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "English counties",
+    "items": [
+     "Kent",
+     "Devon",
+     "Dorset",
+     "Norfolk"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Thomases at Henry VIII's court, by surname",
+    "items": [
+     "More",
+     "Wolsey",
+     "Cranmer",
+     "Wyatt"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Favourites or suitors of Elizabeth I, by surname or title",
+    "items": [
+     "Essex",
+     "Leicester",
+     "Hatton",
+     "Anjou"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Lord Protector of England, by surname or title",
+    "items": [
+     "Cromwell",
+     "Somerset",
+     "Gloucester",
+     "Bedford"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-347",
+  "title": "Signs of the Times",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Parts of a piano",
+    "items": [
+     "Keys",
+     "Hammers",
+     "Pedals",
+     "Strings"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Shown on the back of the US one-dollar bill",
+    "items": [
+     "Pyramid",
+     "Shield",
+     "Olive branch",
+     "Stars"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Instruments of the Passion in Christian art",
+    "items": [
+     "Nails",
+     "Sponge",
+     "Ladder",
+     "Dice"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Saints' emblems recalling a torture or execution",
+    "items": [
+     "Gridiron",
+     "Wheel",
+     "Arrows",
+     "Saltire"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-348",
+  "title": "Food for Thought",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Popular diets",
+    "items": [
+     "Atkins",
+     "Keto",
+     "Paleo",
+     "Mediterranean"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Council of ___ (church councils)",
+    "items": [
+     "Trent",
+     "Nicaea",
+     "Constance",
+     "Clermont"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Edict of ___",
+    "items": [
+     "Nantes",
+     "Milan",
+     "Worms",
+     "Fontainebleau"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "The Sack of ___",
+    "items": [
+     "Magdeburg",
+     "Antwerp",
+     "Delhi",
+     "Lindisfarne"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-349",
+  "title": "Passport Control",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Neutral from 1939 to 1945",
+    "items": [
+     "Switzerland",
+     "Sweden",
+     "Portugal",
+     "Ireland"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Countries that double as given names",
+    "items": [
+     "Jordan",
+     "Chad",
+     "Georgia",
+     "India"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Won independence from Britain after 1950",
+    "items": [
+     "Ghana",
+     "Jamaica",
+     "Kenya",
+     "Cyprus"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Turned against Germany in 1943-44",
+    "items": [
+     "Italy",
+     "Romania",
+     "Bulgaria",
+     "Finland"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-350",
+  "title": "Front Runners",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Created a famous imaginary land",
+    "items": [
+     "Lewis",
+     "Barrie",
+     "Carroll",
+     "Swift"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Time's Man of the Year at least once",
+    "items": [
+     "Lindbergh",
+     "Gandhi",
+     "Eisenhower",
+     "De Gaulle"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Given names of mid-century US novelists",
+    "items": [
+     "Ernest",
+     "Kurt",
+     "Harper",
+     "Truman"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Fought in the Battle of the Somme, 1916",
+    "items": [
+     "Tolkien",
+     "Milne",
+     "Macmillan",
+     "Hitler"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-351",
+  "title": "Room for Manoeuvre",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Novels by Virginia Woolf",
+    "items": [
+     "Mrs Dalloway",
+     "To the Lighthouse",
+     "The Waves",
+     "Night and Day"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Songs by Cole Porter",
+    "items": [
+     "Anything Goes",
+     "Let's Do It",
+     "I Get a Kick Out of You",
+     "Begin the Beguine"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "The 'Big Four' at the 1919 Paris peace talks",
+    "items": [
+     "Wilson",
+     "Lloyd George",
+     "Clemenceau",
+     "Orlando"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Honours a man who led a British government",
+    "items": [
+     "Pittsburgh",
+     "Melbourne",
+     "Earl Grey",
+     "Bobby"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-352",
+  "title": "State of the Union",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Rodgers and Hammerstein musicals",
+    "items": [
+     "Oklahoma!",
+     "Carousel",
+     "South Pacific",
+     "The King and I"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Seceded to join the Confederacy",
+    "items": [
+     "Texas",
+     "Mississippi",
+     "Florida",
+     "Alabama"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Admitted to the Union after 1900",
+    "items": [
+     "Arizona",
+     "New Mexico",
+     "Alaska",
+     "Hawaii"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "US battleships in port when Japan attacked, 7 Dec 1941",
+    "items": [
+     "Nevada",
+     "Tennessee",
+     "California",
+     "Maryland"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-353",
+  "title": "Closing Time",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Monty Python sketches",
+    "items": [
+     "Dead Parrot",
+     "Lumberjack",
+     "Silly Walks",
+     "Spam"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Came to an end between 1801 and 1900",
+    "items": [
+     "Mughal Empire",
+     "East India Company",
+     "Papal States",
+     "Spanish Inquisition"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Came to an end between 1901 and 2000",
+    "items": [
+     "Prohibition",
+     "Apartheid",
+     "The Raj",
+     "Qing dynasty"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Once meant a person doing the job, now usually a machine",
+    "items": [
+     "Computer",
+     "Typewriter",
+     "Calculator",
+     "Printer"
+    ]
+   }
+  ]
  }
 ]

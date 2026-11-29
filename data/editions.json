@@ -4804,6 +4804,258 @@
    "thread": [
     "conn-342"
    ]
+  },
+  "203": {
+   "date": "2027-01-18",
+   "who": [
+    "kipling",
+    "charlemagne",
+    "richard-wagner"
+   ],
+   "map": [
+    "jfk",
+    "catherine-of-aragon",
+    "shinzo-abe"
+   ],
+   "what": [
+    "mount-rushmore",
+    "dome-of-the-rock",
+    "piri-reis-map"
+   ],
+   "thread": [
+    "conn-339"
+   ]
+  },
+  "204": {
+   "date": "2027-01-19",
+   "who": [
+    "hitler",
+    "helen-keller",
+    "edgar-allan-poe"
+   ],
+   "map": [
+    "ferdinand-magellan",
+    "amerigo-vespucci",
+    "horace"
+   ],
+   "what": [
+    "hungarian-parliament",
+    "blue-mosque",
+    "school-of-athens"
+   ],
+   "thread": [
+    "conn-343"
+   ]
+  },
+  "205": {
+   "date": "2027-01-20",
+   "who": [
+    "rfk",
+    "ho-chi-minh",
+    "friedrich-nietzsche"
+   ],
+   "map": [
+    "john-lennon",
+    "hedy-lamarr",
+    "alexander-i-of-russia"
+   ],
+   "what": [
+    "voynich-manuscript",
+    "great-buddha-kamakura",
+    "mount-nemrut"
+   ],
+   "thread": [
+    "conn-340"
+   ]
+  },
+  "206": {
+   "date": "2027-01-21",
+   "who": [
+    "joseph-stalin",
+    "george-vi",
+    "louis-xiv"
+   ],
+   "map": [
+    "bruce-lee",
+    "joanofarc",
+    "seneca"
+   ],
+   "what": [
+    "st-edwards-crown",
+    "windsor-castle",
+    "alhambra-lions"
+   ],
+   "thread": [
+    "conn-345"
+   ]
+  },
+  "207": {
+   "date": "2027-01-22",
+   "who": [
+    "tchaikovsky",
+    "george-iii",
+    "isambard-brunel"
+   ],
+   "map": [
+    "che-guevara",
+    "elizabeth-taylor",
+    "belisarius"
+   ],
+   "what": [
+    "declaration-independence",
+    "winged-victory",
+    "venus-willendorf"
+   ],
+   "thread": [
+    "conn-347"
+   ]
+  },
+  "208": {
+   "date": "2027-01-23",
+   "who": [
+    "pinochet",
+    "henry-v",
+    "jawaharlal-nehru"
+   ],
+   "map": [
+    "archduke-franz-ferdinand",
+    "grand-duchess-anastasia",
+    "georges-clemenceau"
+   ],
+   "what": [
+    "colosseum",
+    "gundestrup-cauldron",
+    "himeji-castle"
+   ],
+   "thread": [
+    "conn-348"
+   ]
+  },
+  "209": {
+   "date": "2027-01-24",
+   "who": [
+    "muhammad-ali",
+    "dante-alighieri",
+    "peter-great"
+   ],
+   "map": [
+    "edward-teach-blackbeard",
+    "marlene-dietrich",
+    "boris-yeltsin"
+   ],
+   "what": [
+    "kremlin-walls",
+    "portland-vase",
+    "bayon-temple"
+   ],
+   "thread": [
+    "conn-352"
+   ]
+  },
+  "210": {
+   "date": "2027-01-25",
+   "who": [
+    "alfred-hitchcock",
+    "sojourner-truth",
+    "franz-schubert"
+   ],
+   "map": [
+    "william-iii",
+    "cook",
+    "herodotus"
+   ],
+   "what": [
+    "leaning-tower-pisa",
+    "boudhanath",
+    "us-constitution"
+   ],
+   "thread": [
+    "conn-344"
+   ]
+  },
+  "211": {
+   "date": "2027-01-26",
+   "who": [
+    "martin-luther-king-jr",
+    "kim-il-sung",
+    "jimmy-carter"
+   ],
+   "map": [
+    "lord-byron",
+    "josephine-baker",
+    "herbert-hoover"
+   ],
+   "what": [
+    "machu-picchu",
+    "sacre-coeur",
+    "shroud-of-turin"
+   ],
+   "thread": [
+    "conn-349"
+   ]
+  },
+  "212": {
+   "date": "2027-01-27",
+   "who": [
+    "rockefeller",
+    "haile-selassie",
+    "robert-e-lee"
+   ],
+   "map": [
+    "jorge-luis-borges",
+    "mark-antony",
+    "benazir-bhutto"
+   ],
+   "what": [
+    "titanic",
+    "golden-pavilion",
+    "bayeux-tapestry"
+   ],
+   "thread": [
+    "conn-346"
+   ]
+  },
+  "213": {
+   "date": "2027-01-28",
+   "who": [
+    "vivien-leigh",
+    "frederick-douglass",
+    "empress-theodora"
+   ],
+   "map": [
+    "paul-the-apostle",
+    "napoleon-iii",
+    "henry-vii"
+   ],
+   "what": [
+    "neuschwanstein-castle",
+    "world-trade-center",
+    "girl-pearl-earring"
+   ],
+   "thread": [
+    "conn-350"
+   ]
+  },
+  "214": {
+   "date": "2027-01-29",
+   "who": [
+    "walt-whitman",
+    "nero",
+    "eva-peron"
+   ],
+   "map": [
+    "pythagoras",
+    "rene-descartes",
+    "yasser-arafat"
+   ],
+   "what": [
+    "colossus-rhodes",
+    "last-supper",
+    "tut-mask"
+   ],
+   "thread": [
+    "conn-351"
+   ]
   }
  },
  "threeRoundEdition": 30
