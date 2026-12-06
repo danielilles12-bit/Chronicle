@@ -16544,5 +16544,522 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conn-354",
+  "title": "Bell, Book and Candle",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Fashion designers, minus the surname",
+    "items": [
+     "Calvin",
+     "Ralph",
+     "Coco",
+     "Tommy"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Their followers took their name",
+    "items": [
+     "Luther",
+     "Wesley",
+     "Benedict",
+     "Dominic"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Real people who give their name to a Shakespeare play",
+    "items": [
+     "Macbeth",
+     "Richard II",
+     "Richard III",
+     "Antony"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Excommunicated",
+    "items": [
+     "King John",
+     "Henry VIII",
+     "Robert the Bruce",
+     "Tolstoy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-355",
+  "title": "Night School",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Programming languages",
+    "items": [
+     "Python",
+     "Pascal",
+     "Basic",
+     "Cobol"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Star names that come from Arabic",
+    "items": [
+     "Betelgeuse",
+     "Aldebaran",
+     "Altair",
+     "Vega"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Read in medieval Europe through Arabic translations",
+    "items": [
+     "Ptolemy",
+     "Euclid",
+     "Galen",
+     "Hippocrates"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Fought off a Mongol invasion",
+    "items": [
+     "Japan",
+     "Vietnam",
+     "Egypt",
+     "Java"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-356",
+  "title": "Naming Rights",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Span the East River or the Hudson",
+    "items": [
+     "Brooklyn",
+     "Williamsburg",
+     "Queensboro",
+     "George Washington"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Painters known by where they came from",
+    "items": [
+     "Caravaggio",
+     "Veronese",
+     "El Greco",
+     "Da Vinci"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Italian for 'little ___'",
+    "items": [
+     "Botticelli",
+     "Tintoretto",
+     "Spaghetti",
+     "Canaletto"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Sailed in the service of a foreign crown",
+    "items": [
+     "Cabot",
+     "Vespucci",
+     "Verrazzano",
+     "Bering"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-357",
+  "title": "Building Society",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Completes a big-city US newspaper's name",
+    "items": [
+     "Post",
+     "Tribune",
+     "Herald",
+     "Chronicle"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Construction began in the 1100s",
+    "items": [
+     "Notre-Dame",
+     "Angkor Wat",
+     "Tower of Pisa",
+     "Chartres"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Construction began in the 1500s",
+    "items": [
+     "St Peter's",
+     "St Basil's",
+     "Hampton Court",
+     "Globe"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Construction began in the 1600s",
+    "items": [
+     "Taj Mahal",
+     "Blue Mosque",
+     "St Paul's",
+     "Red Fort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-358",
+  "title": "Something Borrowed",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "UK supermarket chains",
+    "items": [
+     "Tesco",
+     "Asda",
+     "Waitrose",
+     "Morrisons"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Chinese in origin, now everyday English",
+    "items": [
+     "Ketchup",
+     "Kowtow",
+     "Gung-ho",
+     "Wok"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Name comes from Old Norse",
+    "items": [
+     "Iceland",
+     "Greenland",
+     "Swansea",
+     "Anglesey"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Changed hands through a royal marriage",
+    "items": [
+     "Tangier",
+     "Orkney",
+     "Shetland",
+     "Aquitaine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-359",
+  "title": "Settling In",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Film title that is simply a city",
+    "items": [
+     "Fargo",
+     "Philadelphia",
+     "Nashville",
+     "Dunkirk"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Founded by the Spanish",
+    "items": [
+     "Lima",
+     "Havana",
+     "Buenos Aires",
+     "San Francisco"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Founded by the Portuguese",
+    "items": [
+     "Rio",
+     "São Paulo",
+     "Macau",
+     "Luanda"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Founded by the Dutch",
+    "items": [
+     "Cape Town",
+     "New York",
+     "Harlem",
+     "Albany"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-360",
+  "title": "Hold the Front Page",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Cartoon cats",
+    "items": [
+     "Sylvester",
+     "Felix",
+     "Tom",
+     "Top Cat"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "___ Crisis, 1930s to 1970s",
+    "items": [
+     "Cuban Missile",
+     "Abdication",
+     "Oil",
+     "Munich"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "___ Doctrine",
+    "items": [
+     "Monroe",
+     "Eisenhower",
+     "Nixon",
+     "Brezhnev"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "___ Plot",
+    "items": [
+     "Gunpowder",
+     "July",
+     "Vegetable",
+     "Burial"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-361",
+  "title": "Join the Club",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Village People hits",
+    "items": [
+     "YMCA",
+     "Macho Man",
+     "In the Navy",
+     "Go West"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "British organisations founded between 1837 and 1901",
+    "items": [
+     "Salvation Army",
+     "Barnardo's",
+     "National Trust",
+     "NSPCC"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "___ Trail",
+    "items": [
+     "Oregon",
+     "Santa Fe",
+     "Inca",
+     "Ho Chi Minh"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Members of faiths founded in 19th-century America",
+    "items": [
+     "Mormon",
+     "Adventist",
+     "Jehovah's Witness",
+     "Christian Scientist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-362",
+  "title": "Good Grief",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Peanuts characters",
+    "items": [
+     "Charlie Brown",
+     "Linus",
+     "Snoopy",
+     "Schroeder"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "___ Generation",
+    "items": [
+     "Lost",
+     "Beat",
+     "Windrush",
+     "Greatest"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Nicknames given to ancient human or hominin remains",
+    "items": [
+     "Lucy",
+     "Ötzi",
+     "Cheddar Man",
+     "Peking Man"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Call signs of Apollo spacecraft",
+    "items": [
+     "Aquarius",
+     "Falcon",
+     "Casper",
+     "Kitty Hawk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-363",
+  "title": "Marching Orders",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Footwear",
+    "items": [
+     "Brogue",
+     "Loafer",
+     "Moccasin",
+     "Espadrille"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Became a field marshal between 1900 and 1950",
+    "items": [
+     "Montgomery",
+     "Haig",
+     "Kitchener",
+     "Rommel"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Present at the Battle of Waterloo, 1815",
+    "items": [
+     "Wellington",
+     "Blücher",
+     "Copenhagen",
+     "Bonaparte"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "___ Line, named for a man or men",
+    "items": [
+     "Maginot",
+     "Mason-Dixon",
+     "Plimsoll",
+     "Hindenburg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-364",
+  "title": "Tricks of the Trade",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Stage magicians",
+    "items": [
+     "Copperfield",
+     "Blaine",
+     "Dynamo",
+     "Daniels"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Fled Nazi Germany or Austria",
+    "items": [
+     "Freud",
+     "von Trapp",
+     "Brecht",
+     "Wilder"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Funded by a bequest in a will",
+    "items": [
+     "Nobel",
+     "Juilliard",
+     "Smithsonian",
+     "Pulitzer"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Held a patent for an invention",
+    "items": [
+     "Twain",
+     "Houdini",
+     "Einstein",
+     "Lamarr"
+    ]
+   }
+  ]
  }
 ]
