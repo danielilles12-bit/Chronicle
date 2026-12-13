@@ -17061,5 +17061,240 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conn-365",
+  "title": "Bah, Humbug",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Precedes 'Island' in a famous name",
+    "items": [
+     "Hong Kong",
+     "Rhode",
+     "Ellis",
+     "Treasure"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Ruled by Spain at some point before 1800",
+    "items": [
+     "Jamaica",
+     "Gibraltar",
+     "Louisiana",
+     "Netherlands"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Banned under England's Puritan regime, 1640s-50s",
+    "items": [
+     "Theatres",
+     "Maypoles",
+     "Christmas",
+     "Horse racing"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Banned by an English king to keep men at archery practice",
+    "items": [
+     "Football",
+     "Tennis",
+     "Bowls",
+     "Cockfighting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-366",
+  "title": "Old Flames",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Bywords for a ladies' man",
+    "items": [
+     "Don Juan",
+     "Lothario",
+     "Romeo",
+     "Casanova"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Born in Florence",
+    "items": [
+     "Dante",
+     "Machiavelli",
+     "Vespucci",
+     "Gucci"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Executed on a pyre",
+    "items": [
+     "Joan of Arc",
+     "Savonarola",
+     "Thomas Cranmer",
+     "Giordano Bruno"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Fictional names that became English adjectives",
+    "items": [
+     "Quixote",
+     "Utopia",
+     "Lilliput",
+     "Gargantua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-367",
+  "title": "Cabinet of Curiosities",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Universal horror films of the 1930s and 40s, minus 'The'",
+    "items": [
+     "Frankenstein",
+     "Wolf Man",
+     "Invisible Man",
+     "Phantom of the Opera"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Reached Western Europe from the Ottoman Turks",
+    "items": [
+     "Coffee",
+     "Tulips",
+     "Inoculation",
+     "Divan"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Prescribed as medicine in Tudor and Stuart England",
+    "items": [
+     "Mummy",
+     "Tobacco",
+     "Unicorn horn",
+     "Leeches"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Fictional figures borrowing the name of a real man who lived 1300-1800",
+    "items": [
+     "Dracula",
+     "Faust",
+     "Munchausen",
+     "Rob Roy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-368",
+  "title": "Household Names",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Brothers in Motown's Jackson 5",
+    "items": [
+     "Jackie",
+     "Jermaine",
+     "Marlon",
+     "Michael"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "The four Kennedy brothers, by the name they went by",
+    "items": [
+     "Joe",
+     "Jack",
+     "Bobby",
+     "Teddy"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Had a city renamed in their honour, since renamed again",
+    "items": [
+     "Lenin",
+     "Tito",
+     "Karl Marx",
+     "Gorky"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Opening half of a hyphenated 19th-century conflict",
+    "items": [
+     "Franco",
+     "Anglo",
+     "Russo",
+     "Sino"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-369",
+  "title": "Common Names",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Scottish-born writers",
+    "items": [
+     "Burns",
+     "Stevenson",
+     "Barrie",
+     "Scott"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Walked on the Moon",
+    "items": [
+     "Armstrong",
+     "Aldrin",
+     "Shepard",
+     "Bean"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Founded or led a 19th-century religious movement",
+    "items": [
+     "Smith",
+     "Young",
+     "Booth",
+     "Eddy"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Wrote novels in a language that was not their mother tongue",
+    "items": [
+     "Conrad",
+     "Nabokov",
+     "Rand",
+     "Beckett"
+    ]
+   }
+  ]
  }
 ]
