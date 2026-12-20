@@ -17296,5 +17296,475 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conn-370",
+  "title": "Rock of Ages",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Heavy metal bands",
+    "items": [
+     "Metallica",
+     "Black Sabbath",
+     "Judas Priest",
+     "Megadeth"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Honours a monarch",
+    "items": [
+     "Bluetooth",
+     "August",
+     "Carolina",
+     "Jamestown"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Named for a battle",
+    "items": [
+     "Marathon",
+     "Balaclava",
+     "Magenta",
+     "Blenheim Palace"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Popular myths about medieval Europe",
+    "items": [
+     "Horned helmet",
+     "Chastity belt",
+     "Flat Earth",
+     "Iron Maiden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-371",
+  "title": "Parklife",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Britpop bands",
+    "items": [
+     "Blur",
+     "Pulp",
+     "Suede",
+     "Supergrass"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Sent as a gift to a medieval or Renaissance ruler",
+    "items": [
+     "Leopard",
+     "Giraffe",
+     "Polar bear",
+     "Rhinoceros"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Derived from a saint's name",
+    "items": [
+     "Catherine wheel",
+     "Valentine",
+     "Santa Claus",
+     "Tawdry"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Words that began in the language of the pharaohs",
+    "items": [
+     "Oasis",
+     "Ebony",
+     "Adobe",
+     "Ibis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-372",
+  "title": "Dig This",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Brass instruments",
+    "items": [
+     "Trombone",
+     "Tuba",
+     "Cornet",
+     "Bugle"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Found in Tutankhamun's tomb",
+    "items": [
+     "Boomerang",
+     "Trumpet",
+     "Garlic",
+     "Chariot"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Found in the Sutton Hoo ship burial",
+    "items": [
+     "Helmet",
+     "Buckle",
+     "Drinking horn",
+     "Coins"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Found on or with Ötzi the Iceman",
+    "items": [
+     "Tattoos",
+     "Fungus",
+     "Copper axe",
+     "Bearskin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-373",
+  "title": "Fast Food",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Rodents",
+    "items": [
+     "Hamster",
+     "Squirrel",
+     "Porcupine",
+     "Gerbil"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "In the title of an Aesop fable",
+    "items": [
+     "Tortoise",
+     "Hare",
+     "Grasshopper",
+     "Fox"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "First domesticated in the Andes",
+    "items": [
+     "Alpaca",
+     "Guinea pig",
+     "Quinoa",
+     "Llama"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Once classed as fish so they could be eaten in Lent",
+    "items": [
+     "Beaver",
+     "Capybara",
+     "Puffin",
+     "Barnacle goose"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-374",
+  "title": "Lap of Luxury",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Cat's ___",
+    "items": [
+     "Whiskers",
+     "Cradle",
+     "Eyes",
+     "Meow"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Served at medieval royal feasts",
+    "items": [
+     "Crane",
+     "Porpoise",
+     "Heron",
+     "Boar"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Originated in the Persian language",
+    "items": [
+     "Caravan",
+     "Shawl",
+     "Bazaar",
+     "Pyjamas"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "___ Throne",
+    "items": [
+     "Peacock",
+     "Chrysanthemum",
+     "Dragon",
+     "Iron"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-375",
+  "title": "Venue Diagram",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Where a serving president or prime minister was assassinated, 1900-2000",
+    "items": [
+     "Dallas",
+     "Stockholm",
+     "Tel Aviv",
+     "New Delhi"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Staged the Winter Games",
+    "items": [
+     "Sarajevo",
+     "Calgary",
+     "Oslo",
+     "Sochi"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Hosted a US-Soviet leaders' summit",
+    "items": [
+     "Reykjavik",
+     "Helsinki",
+     "Camp David",
+     "Vienna"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Besieged by Axis forces, 1940-44",
+    "items": [
+     "Malta",
+     "Leningrad",
+     "Tobruk",
+     "Sevastopol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-376",
+  "title": "Over by Christmas",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Animated films of the 1990s, by title",
+    "items": [
+     "Anastasia",
+     "Pocahontas",
+     "Mulan",
+     "Hercules"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Died in 1916",
+    "items": [
+     "Franz Joseph",
+     "Rasputin",
+     "Jack London",
+     "Henry James"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Romanovs shot at Yekaterinburg in July 1918",
+    "items": [
+     "Nicholas",
+     "Alexandra",
+     "Olga",
+     "Alexei"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Canadian cities honouring a historical figure",
+    "items": [
+     "Kitchener",
+     "Vancouver",
+     "Regina",
+     "Halifax"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-377",
+  "title": "Moonlighting",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Playing them won an actor the Best Actor Oscar",
+    "items": [
+     "Idi Amin",
+     "Stephen Hawking",
+     "Oppenheimer",
+     "George VI"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Covered a conflict as a press correspondent",
+    "items": [
+     "Churchill",
+     "Cronkite",
+     "Steinbeck",
+     "Orwell"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Wrote a famous work while imprisoned",
+    "items": [
+     "John Bunyan",
+     "Oscar Wilde",
+     "Walter Raleigh",
+     "Hitler"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Volunteered as an ambulance driver, 1914-18",
+    "items": [
+     "Walt Disney",
+     "Ray Kroc",
+     "Somerset Maugham",
+     "Hemingway"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-378",
+  "title": "Pet Sounds",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Dogs named in a film title",
+    "items": [
+     "Lassie",
+     "Scooby-Doo",
+     "Marley",
+     "Hooch"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Never married",
+    "items": [
+     "Nikola Tesla",
+     "Isaac Newton",
+     "Florence Nightingale",
+     "Jane Austen"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Lost most or all of their sight as adults",
+    "items": [
+     "John Milton",
+     "James Joyce",
+     "Handel",
+     "Joseph Pulitzer"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Lost most or all of their hearing",
+    "items": [
+     "Beethoven",
+     "Goya",
+     "Thomas Edison",
+     "Helen Keller"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-379",
+  "title": "Usual Suspects",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Villains of 19th-century British fiction",
+    "items": [
+     "Moriarty",
+     "Dracula",
+     "Mr Hyde",
+     "Long John Silver"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Shot dead",
+    "items": [
+     "Billy the Kid",
+     "Jesse James",
+     "John Dillinger",
+     "Bonnie Parker"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Executed by hanging",
+    "items": [
+     "Captain Kidd",
+     "Dr Crippen",
+     "John Brown",
+     "Ned Kelly"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "True identity never confirmed",
+    "items": [
+     "Jack the Ripper",
+     "Zodiac Killer",
+     "D. B. Cooper",
+     "Man in the Iron Mask"
+    ]
+   }
+  ]
  }
 ]
