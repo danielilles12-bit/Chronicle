@@ -17766,5 +17766,240 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conn-380",
+  "title": "Top Brass",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Headgear",
+    "items": [
+     "Crown",
+     "Mitre",
+     "Hood",
+     "Bonnet"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Chancellors of Germany",
+    "items": [
+     "Bismarck",
+     "Adenauer",
+     "Brandt",
+     "Kohl"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Warships sunk between 1939 and 1945",
+    "items": [
+     "Arizona",
+     "Tirpitz",
+     "Royal Oak",
+     "Prince of Wales"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Statuses within the British Empire in the 1920s",
+    "items": [
+     "Dominion",
+     "Protectorate",
+     "Mandate",
+     "Colony"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-381",
+  "title": "Freedom of the City",
+  "difficulty": "hard",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Largely destroyed by bombing, 1937-45",
+    "items": [
+     "Guernica",
+     "Rotterdam",
+     "Dresden",
+     "Hiroshima"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Medieval Cinque Ports, counting the two 'Ancient Towns'",
+    "items": [
+     "Dover",
+     "Sandwich",
+     "Romney",
+     "Rye"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Still ringed by most of their medieval defences",
+    "items": [
+     "Carcassonne",
+     "York",
+     "Dubrovnik",
+     "Tallinn"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Belonged to the Hanseatic League",
+    "items": [
+     "Gdańsk",
+     "Hamburg",
+     "Bremen",
+     "Riga"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-382",
+  "title": "Brand New World",
+  "difficulty": "medium",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Luxury fashion, watch and jewellery brands",
+    "items": [
+     "Tiffany",
+     "Rolex",
+     "Chanel",
+     "Prada"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Led European expeditions into what is now the US or Canada",
+    "items": [
+     "Cartier",
+     "Champlain",
+     "Ponce de León",
+     "De Soto"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Cities in Canada",
+    "items": [
+     "Vancouver",
+     "Montreal",
+     "Toronto",
+     "Calgary"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Settled by Europeans before 1610 in what became the US or Canada",
+    "items": [
+     "Jamestown",
+     "Roanoke",
+     "St Augustine",
+     "Quebec"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-383",
+  "title": "Roll Up, Roll Up",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Fictional elephants",
+    "items": [
+     "Dumbo",
+     "Babar",
+     "Horton",
+     "Elmer"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Words for 'huge'",
+    "items": [
+     "Colossal",
+     "Gargantuan",
+     "Mammoth",
+     "Gigantic"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Thrilled crowds with daredevil stunts or sharpshooting before 1930",
+    "items": [
+     "Houdini",
+     "Léotard",
+     "Annie Oakley",
+     "Buffalo Bill"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Stars promoted by P. T. Barnum",
+    "items": [
+     "Tom Thumb",
+     "Jumbo",
+     "Jenny Lind",
+     "Chang and Eng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conn-384",
+  "title": "Rising Stars",
+  "difficulty": "easy",
+  "groups": [
+   {
+    "colour": "yellow",
+    "label": "Japanese car makers",
+    "items": [
+     "Toyota",
+     "Honda",
+     "Nissan",
+     "Subaru"
+    ]
+   },
+   {
+    "colour": "green",
+    "label": "Invented in Japan",
+    "items": [
+     "Instant noodles",
+     "Bullet train",
+     "Walkman",
+     "Emoji"
+    ]
+   },
+   {
+    "colour": "blue",
+    "label": "Japanese firms already trading in the 1800s",
+    "items": [
+     "Nintendo",
+     "Yamaha",
+     "Mitsubishi",
+     "Seiko"
+    ]
+   },
+   {
+    "colour": "purple",
+    "label": "Seen as Japanese, but originated abroad",
+    "items": [
+     "Tempura",
+     "Ramen",
+     "Bonsai",
+     "Sudoku"
+    ]
+   }
+  ]
  }
 ]
